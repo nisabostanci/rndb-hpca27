@@ -1,0 +1,25 @@
+title: Ramulator+DRAM Bender Tutorial @ HPCA 2027
+description: Cutting-Edge Infrastructures for Real and Future Memory System Evaluation @ HPCA 2027
+baseurl: ""
+url: "https://nisabostanci.github.io/rndb-hpca27"
+
+# Theme settings
+# remote_theme: pages-themes/primer@v0.6.0
+theme: minima
+plugins:
+  - jekyll-remote-theme
+
+# Site settings
+show_downloads: false
+google_analytics:
+
+# Tutorial details
+workshop:
+  title: "Ramulator+DRAM Bender Tutorial"
+  full_title: "Cutting-Edge Infrastructures for Real and Future Memory System Evaluation"
+  date: "March 20th or 21st, 2027 (day and time TBA, MDT)"
+  location: "Salt Lake City, Utah, USA"
+  venue: "Salt Lake Marriott Downtown at City Creek (room TBA)"
+  conference: "HPCA 2027"
+  conference_full: "33rd IEEE International Symposium on High-Performance Computer Architecture"
+  livestream: "TBD"
